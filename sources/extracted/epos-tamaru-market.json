@@ -1,11 +1,11 @@
 {
   "sourceId": "epos-tamaru-market",
   "sourceUrl": "https://tamaru.eposcard.co.jp/",
-  "fetchedAt": "2026-11-23T01:25:43.160Z",
+  "fetchedAt": "2026-11-30T02:29:26.484Z",
   "promptVersion": "epos-tamaru-v1.1",
   "extractor": "epos-tamaru",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "合計64ショップ中、重複・定額付与型・地域限定等を除外し60ショップを抽出。Adobe Creative Cloud, 朝日小学生新聞・朝日中高生新聞 は定額付与型のため対象外。 [sync] schema 違反で除去したアイテム: memberships:11。",
+  "notes": "人気ショップランキング、特集・キャンペーン、新着ショップ、注目ショップから抽出。定額ポイント付与のショップ (ZOZOTOWN (新規購入) 475pt, 朝日小学生新聞・朝日中高生新聞 225pt, Samsungリワードポイント還元) は対象外とした。総 N 件中 60 件抽出の制限は適用せず、全て抽出。",
   "programs": [
     {
       "programId": "prog-epos-tamaru-2x",
@@ -22,7 +22,7 @@
       "description": "たまるマーケット経由で 2倍 (総倍率、EPOS 基本 0.5% × 2 = 実効 1.0%)",
       "conditions": "たまるマーケット経由での購入が必要。",
       "entryUrl": "https://tamaru.eposcard.co.jp/",
-      "evidenceQuote": "楽天市場 エポスポイント 2 倍",
+      "evidenceQuote": "マルイのネット通販≪マルイウェブチャネル≫ エポスポイント 2 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -217,6 +217,25 @@
       "ambiguity": 0.05
     },
     {
+      "programId": "prog-epos-tamaru-18x",
+      "name": "たまるマーケット (18倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "epos-card",
+        "epos-gold",
+        "epos-platinum"
+      ],
+      "rate": 0.09,
+      "currencyId": "epos",
+      "bonusType": "primary",
+      "description": "たまるマーケット経由で 18倍 (総倍率、EPOS 基本 0.5% × 18 = 実効 9.0%)",
+      "conditions": "たまるマーケット経由での購入が必要。",
+      "entryUrl": "https://tamaru.eposcard.co.jp/",
+      "evidenceQuote": "ショップジャパン エポスポイント 18 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
       "programId": "prog-epos-tamaru-19x",
       "name": "たまるマーケット (19倍)",
       "scope": "member-stores",
@@ -229,28 +248,28 @@
       "currencyId": "epos",
       "bonusType": "primary",
       "description": "たまるマーケット経由で 19倍 (総倍率、EPOS 基本 0.5% × 19 = 実効 9.5%)",
-      "conditions": "たまるマーケット経由での購入が必要。",
+      "conditions": "たまるマーケット経由での購入が必要。\nゴールド・プラチナ会員は+1倍 (19倍)。",
       "entryUrl": "https://tamaru.eposcard.co.jp/",
       "evidenceQuote": "IPSA 公式サイト エポスポイント 19 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-epos-tamaru-21x",
-      "name": "たまるマーケット (21倍)",
+      "programId": "prog-epos-tamaru-22x",
+      "name": "たまるマーケット (22倍)",
       "scope": "member-stores",
       "cardIds": [
         "epos-card",
         "epos-gold",
         "epos-platinum"
       ],
-      "rate": 0.105,
+      "rate": 0.11,
       "currencyId": "epos",
       "bonusType": "primary",
-      "description": "たまるマーケット経由で 21倍 (総倍率、EPOS 基本 0.5% × 21 = 実効 10.5%)",
+      "description": "たまるマーケット経由で 22倍 (総倍率、EPOS 基本 0.5% × 22 = 実効 11.0%)",
       "conditions": "たまるマーケット経由での購入が必要。",
       "entryUrl": "https://tamaru.eposcard.co.jp/",
-      "evidenceQuote": "e87.com（千趣会 イイハナ） エポスポイント 21 倍",
+      "evidenceQuote": "e87.com（千趣会 イイハナ） エポスポイント 22 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -288,7 +307,7 @@
       "description": "たまるマーケット経由で 30倍 (総倍率、EPOS 基本 0.5% × 30 = 実効 15.0%)",
       "conditions": "たまるマーケット経由での購入が必要。",
       "entryUrl": "https://tamaru.eposcard.co.jp/",
-      "evidenceQuote": "ドクターシーラボ公式オンラインショップ エポスポイント 30 倍",
+      "evidenceQuote": "Adobe Creative Cloud エポスポイント 30 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }
@@ -303,15 +322,15 @@
     },
     {
       "programId": "prog-epos-tamaru-2x",
-      "storeId": "rakuten-ichiba",
-      "evidenceQuote": "楽天市場 エポスポイント 2 倍",
+      "storeId": "marui",
+      "evidenceQuote": "マルイのネット通販≪マルイウェブチャネル≫ エポスポイント 2 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
       "programId": "prog-epos-tamaru-2x",
-      "storeId": "marui",
-      "evidenceQuote": "マルイのネット通販≪マルイウェブチャネル≫ エポスポイント 2 倍",
+      "storeId": "rakuten-ichiba",
+      "evidenceQuote": "楽天市場 エポスポイント 2 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -344,9 +363,9 @@
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-epos-tamaru-2x",
-      "storeId": "gu",
-      "evidenceQuote": "ジーユー オンラインストア エポsポイント 2 倍",
+      "programId": "prog-epos-tamaru-7x",
+      "storeId": "adidas-online-shop",
+      "evidenceQuote": "adidas ONLINE SHOP エポスポイント 7 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -365,6 +384,20 @@
       "ambiguity": 0.05
     },
     {
+      "programId": "prog-epos-tamaru-10x",
+      "storeId": "expedia",
+      "evidenceQuote": "【海外・国内ホテル】旅行予約のエクスペディア エポsポイント 10 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-2x",
+      "storeId": "tripcom-flights",
+      "evidenceQuote": "Trip.com（航空券） エポスポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
       "programId": "prog-epos-tamaru-2x",
       "storeId": "rakuten-travel",
       "evidenceQuote": "楽天トラベル【楽天市場】 エポスポイント 2 倍",
@@ -372,9 +405,30 @@
       "ambiguity": 0.05
     },
     {
+      "programId": "prog-epos-tamaru-6x",
+      "storeId": "tripcom-hotels",
+      "evidenceQuote": "Trip.com（ホテル） エポスポイント 6 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-13x",
+      "storeId": "shiseido-online-store",
+      "evidenceQuote": "資生堂オンラインストア エポスポイント 13 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
       "programId": "prog-epos-tamaru-3x",
       "storeId": "orbis",
       "evidenceQuote": "オルビス エポスポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-4x",
+      "storeId": "at-cosme-shopping",
+      "evidenceQuote": "@cosme SHOPPING エポスポイント 4 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -394,14 +448,14 @@
     },
     {
       "programId": "prog-epos-tamaru-2x",
-      "storeId": "nitori-online-store",
+      "storeId": "nitori",
       "evidenceQuote": "ニトリ 家具・インテリアの通販サイト【楽天市場】 エポスポイント 2 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
       "programId": "prog-epos-tamaru-4x",
-      "storeId": "daiso-net-store",
+      "storeId": "daiso-netstore",
       "evidenceQuote": "ダイソーネットストア エポスポイント 4 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -414,16 +468,16 @@
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-epos-tamaru-4x",
-      "storeId": "iris-plaza",
-      "evidenceQuote": "アイリスプラザ エポスポイント 4 倍",
+      "programId": "prog-epos-tamaru-5x",
+      "storeId": "keyuca-online-shop",
+      "evidenceQuote": "KEYUCA オンラインショップ エポスポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-epos-tamaru-5x",
-      "storeId": "keyuca-online-shop",
-      "evidenceQuote": "KEYUCA オンラインショップ エポスポイント 5 倍",
+      "programId": "prog-epos-tamaru-4x",
+      "storeId": "iris-plaza",
+      "evidenceQuote": "アイリスプラザ エポスポイント 4 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -450,7 +504,7 @@
     },
     {
       "programId": "prog-epos-tamaru-9x",
-      "storeId": "takami-official-online-shop",
+      "storeId": "takami-official-online",
       "evidenceQuote": "タカミ公式オンラインショップ エポスポイント 9 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -477,9 +531,16 @@
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-epos-tamaru-9x",
-      "storeId": "over-e-online-shop",
-      "evidenceQuote": "overE 公式オンラインショップ エポスポイント 9 倍",
+      "programId": "prog-epos-tamaru-13x",
+      "storeId": "overe-online-shop",
+      "evidenceQuote": "overE 公式オンラインショップ エポスポイント 13 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-30x",
+      "storeId": "adobe-creative-cloud",
+      "evidenceQuote": "Adobe Creative Cloud エポスポイント 30 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -512,15 +573,22 @@
       "ambiguity": 0.05
     },
     {
+      "programId": "prog-epos-tamaru-10x",
+      "storeId": "gap-online-store",
+      "evidenceQuote": "Gapオンラインストア エポスポイント 10 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
       "programId": "prog-epos-tamaru-30x",
-      "storeId": "dr-ci-labo-online-shop",
+      "storeId": "dr-ci-labo",
       "evidenceQuote": "ドクターシーラボ公式オンラインショップ エポスポイント 30 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
       "programId": "prog-epos-tamaru-13x",
-      "storeId": "charles-keith-online-store",
+      "storeId": "charles-keith",
       "evidenceQuote": "CHARLES & KEITH 公式オンラインストア エポスポイント 13 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -541,8 +609,15 @@
     },
     {
       "programId": "prog-epos-tamaru-14x",
-      "storeId": "nars-official-online-shop",
+      "storeId": "nars-online-shop",
       "evidenceQuote": "NARS公式オンラインショップ エポスポイント 14 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-9x",
+      "storeId": "hotels-com",
+      "evidenceQuote": "ホテルズドットコム エポスポイント 9 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -555,8 +630,22 @@
     },
     {
       "programId": "prog-epos-tamaru-14x",
-      "storeId": "la-roche-posay-online",
+      "storeId": "la-roche-posay",
       "evidenceQuote": "ラ ロッシュ ポゼ公式ブランド・通販サイト エポスポイント 14 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-3x",
+      "storeId": "jal-pack-domestic",
+      "evidenceQuote": "ジャルパック 国内ツアー エポスポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-4x",
+      "storeId": "jal-pack-international",
+      "evidenceQuote": "ジャルパック 海外ツアー エポスポイント 4 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -583,7 +672,7 @@
     },
     {
       "programId": "prog-epos-tamaru-13x",
-      "storeId": "cefien-online-shop",
+      "storeId": "cefinn-online-shop",
       "evidenceQuote": "セフィーヌ 公式オンラインショップ エポスポイント 13 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -597,7 +686,7 @@
     },
     {
       "programId": "prog-epos-tamaru-5x",
-      "storeId": "big-holiday-ski-snowboard",
+      "storeId": "big-holiday-ski",
       "evidenceQuote": "ビッグホリデースキーツアー＆スノボツアー予約サイト エポスポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -611,7 +700,7 @@
     },
     {
       "programId": "prog-epos-tamaru-10x",
-      "storeId": "belluna",
+      "storeId": "belluna-catalog",
       "evidenceQuote": "カタログ通販ベルーナ（Belluna） エポスポイント 10 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -631,9 +720,9 @@
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-epos-tamaru-10x",
+      "programId": "prog-epos-tamaru-13x",
       "storeId": "est-online-shop",
-      "evidenceQuote": "est（エスト）公式オンラインショップ エポスポイント 10 倍",
+      "evidenceQuote": "est（エスト）公式オンラインショップ エポスポイント 13 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -646,15 +735,22 @@
     },
     {
       "programId": "prog-epos-tamaru-13x",
-      "storeId": "suntory-wellness-online",
+      "storeId": "suntory-wellness",
       "evidenceQuote": "サントリーウエルネスオンライン エポスポイント 13 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-epos-tamaru-21x",
+      "programId": "prog-epos-tamaru-18x",
+      "storeId": "shop-japan",
+      "evidenceQuote": "ショップジャパン エポスポイント 18 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-22x",
       "storeId": "e87-com",
-      "evidenceQuote": "e87.com（千趣会 イイハナ） エポスポイント 21 倍",
+      "evidenceQuote": "e87.com（千趣会 イイハナ） エポスポイント 22 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -674,7 +770,7 @@
     },
     {
       "programId": "prog-epos-tamaru-3x",
-      "storeId": "apa-hotels",
+      "storeId": "apahotels",
       "evidenceQuote": "アパホテルズ＆リゾーツ エポスポイント 3 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -688,7 +784,7 @@
     },
     {
       "programId": "prog-epos-tamaru-5x",
-      "storeId": "nippon-ryoko",
+      "storeId": "nihon-ryoko",
       "evidenceQuote": "日本旅行 エポスポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
@@ -707,472 +803,472 @@
       "name": "Qoo10",
       "category": "ネット通販",
       "evidenceQuote": "Qoo10 エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "gu",
-      "name": "ジーユー",
-      "category": "ファッション",
-      "evidenceQuote": "ジーユー オンラインストア エポスポイント 2 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "adidas-online-shop",
-      "name": "adidas ONLINE SHOP",
-      "category": "ファッション",
-      "evidenceQuote": "adidas ONLINE SHOP エポスポイント 7 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "agoda",
-      "name": "アゴダ",
-      "category": "旅行代理店",
-      "evidenceQuote": "国内・海外のホテル予約ならアゴダ エポスポイント 7 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "expedia",
-      "name": "エクスペディア",
-      "category": "旅行代理店",
-      "evidenceQuote": "【海外・国内ホテル】旅行予約のエクスペディア エポスポイント 10 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "trip-com-flights",
-      "name": "Trip.com（航空券）",
-      "category": "旅行代理店",
-      "evidenceQuote": "Trip.com（航空券） エポスポイント 2 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "rakuten-travel",
-      "name": "楽天トラベル",
-      "category": "旅行代理店",
-      "evidenceQuote": "楽天トラベル【楽天市場】 エポスポイント 2 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "trip-com-hotels",
-      "name": "Trip.com（ホテル）",
-      "category": "旅行代理店",
-      "evidenceQuote": "Trip.com（ホテル） エポスポイント 6 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "shiseido-online-store",
-      "name": "資生堂オンラインストア",
-      "category": "美容",
-      "evidenceQuote": "資生堂オンラインストア エポスポイント 13 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "at-cosme-shopping",
-      "name": "@cosme SHOPPING",
-      "category": "美容",
-      "evidenceQuote": "@cosme SHOPPING エポスポイント 4 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "orbis",
-      "name": "オルビス",
-      "category": "美容",
-      "evidenceQuote": "オルビス エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "dhc-online-shop",
-      "name": "DHCオンラインショップ",
-      "category": "美容",
-      "evidenceQuote": "DHCオンラインショップ エポスポイント 9 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "loccitane-online-shop",
-      "name": "ロクシタンオンラインショップ",
-      "category": "美容",
-      "evidenceQuote": "ロクシタンオンラインショップ エポスポイント 4 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "nitori-online-store",
-      "name": "ニトリ",
-      "category": "ネット通販",
-      "evidenceQuote": "ニトリ 家具・インテリアの通販サイト【楽天市場】 エポスポイント 2 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "daiso-net-store",
-      "name": "ダイソーネットストア",
-      "category": "雑貨",
-      "evidenceQuote": "ダイソーネットストア エポスポイント 4 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "cainz",
-      "name": "カインズ",
-      "category": "ホームセンター",
-      "evidenceQuote": "カインズ エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "keyuca-online-shop",
-      "name": "KEYUCA オンラインショップ",
-      "category": "雑貨",
-      "evidenceQuote": "KEYUCA オンラインショップ エポスポイント 5 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "agoda-activities",
-      "name": "Agoda（遊び・体験予約）",
-      "category": "旅行代理店",
-      "evidenceQuote": "国内・海外の遊び・体験予約ならアゴダ エポスポイント 6 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "agoda-flights",
-      "name": "Agoda（格安航空券予約）",
-      "category": "旅行代理店",
-      "evidenceQuote": "国内・海外の格安航空券予約ならアゴダ エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "bcl-company-online",
-      "name": "BCLカンパニー公式オンラインサイト",
-      "category": "美容",
-      "evidenceQuote": "BCLカンパニー公式オンラインサイト エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "takami-official-online-shop",
-      "name": "タカミ公式オンラインショップ",
-      "category": "美容",
-      "evidenceQuote": "タカミ公式オンラインショップ エポスポイント 9 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "new-balance-outlet",
-      "name": "ニューバランス公式オンラインアウトレット",
-      "category": "ファッション",
-      "evidenceQuote": "ニューバランス公式オンラインアウトレット エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "blue-bottle-coffee-online",
-      "name": "ブルーボトルコーヒー公式オンラインストア",
-      "category": "飲食",
-      "evidenceQuote": "ブルーボトルコーヒー公式オンラインストア エポスポイント 6 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "maison-margiela-fragrances",
-      "name": "メゾン マルジェラ フレグランス公式オンラインストア",
-      "category": "美容",
-      "evidenceQuote": "メゾン マルジェラ フレグランス公式オンラインストア エポスポイント 17 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "over-e-online-shop",
-      "name": "overE 公式オンラインショップ",
-      "category": "ファッション",
-      "evidenceQuote": "overE 公式オンラインショップ エポスポイント 9 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "nissen-online",
-      "name": "ニッセンオンライン",
-      "category": "ネット通販",
-      "evidenceQuote": "ニッセンオンライン エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "yofuku-no-aoyama-online",
-      "name": "洋服の青山オンラインストア",
-      "category": "ファッション",
-      "evidenceQuote": "洋服の青山オンラインストア エポスポイント 25 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "oisix",
-      "name": "Oisix",
-      "category": "ネット通販",
-      "evidenceQuote": "Oisix（おいしっくす） エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "gap-online-store",
-      "name": "Gapオンラインストア",
-      "category": "ファッション",
-      "evidenceQuote": "Gapオンラインストア エポスポイント 10 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "dr-ci-labo-online-shop",
-      "name": "ドクターシーラボ公式オンラインショップ",
-      "category": "美容",
-      "evidenceQuote": "ドクターシーラボ公式オンラインショップ エポスポイント 30 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "charles-keith-online-store",
-      "name": "CHARLES & KEITH 公式オンラインストア",
-      "category": "ファッション",
-      "evidenceQuote": "CHARLES & KEITH 公式オンラインストア エポスポイント 13 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "belluna-gourmet",
-      "name": "ベルーナグルメ",
-      "category": "ネット通販",
-      "evidenceQuote": "ベルーナグルメ エポスポイント 13 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "nars-official-online-shop",
-      "name": "NARS公式オンラインショップ",
-      "category": "美容",
-      "evidenceQuote": "NARS公式オンラインショップ エポスポイント 14 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "hotels-com",
-      "name": "ホテルズドットコム",
-      "category": "旅行代理店",
-      "evidenceQuote": "ホテルズドットコム エポスポイント 9 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "ipsa-official-site",
-      "name": "IPSA 公式サイト",
-      "category": "美容",
-      "evidenceQuote": "IPSA 公式サイト エポスポイント 19 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "la-roche-posay-online",
-      "name": "ラ ロッシュ ポゼ公式ブランド・通販サイト",
-      "category": "美容",
-      "evidenceQuote": "ラ ロッシュ ポゼ公式ブランド・通販サイト エポスポイント 14 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "jal-pack-domestic",
-      "name": "ジャルパック 国内ツアー",
-      "category": "旅行代理店",
-      "evidenceQuote": "ジャルパック 国内ツアー エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "jal-pack-overseas",
-      "name": "ジャルパック 海外ツアー",
-      "category": "旅行代理店",
-      "evidenceQuote": "ジャルパック 海外ツアー エポスポイント 4 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "aeon-shop",
-      "name": "おうちでイオン イオンショップ",
-      "category": "スーパー",
-      "evidenceQuote": "おうちでイオン イオンショップ エポスポイント 7 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "expedia-flights-hotels",
-      "name": "エクスペディア（航空券＋宿泊）",
-      "category": "旅行代理店",
-      "evidenceQuote": "【航空券＋宿泊の同時予約】旅行予約のエクスペディア エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "view-travel",
-      "name": "びゅうトラベル",
-      "category": "旅行代理店",
-      "evidenceQuote": "びゅうトラベル（えきねっと JR東日本国内ツアー） エポスポイント 5 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "cefien-online-shop",
-      "name": "セフィーヌ 公式オンラインショップ",
-      "category": "美容",
-      "evidenceQuote": "セフィーヌ 公式オンラインショップ エポスポイント 13 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "jtb-tabimonogatari",
-      "name": "JTB旅物語公式サイト",
-      "category": "旅行代理店",
-      "evidenceQuote": "JTB旅物語公式サイト エポスポイント 5 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "big-holiday-ski-snowboard",
-      "name": "ビッグホリデースキーツアー＆スノボツアー予約サイト",
-      "category": "旅行代理店",
-      "evidenceQuote": "ビッグホリデースキーツアー＆スノボツアー予約サイト エポスポイント 5 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "ana-travelers",
-      "name": "ANAトラベラーズ",
-      "category": "旅行代理店",
-      "evidenceQuote": "ANAの国内・海外ツアー【ANAトラベラーズ】 エポスポイント 4 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "belluna",
-      "name": "カタログ通販ベルーナ",
-      "category": "ネット通販",
-      "evidenceQuote": "カタログ通販ベルーナ（Belluna） エポスポイント 10 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "fmv-store",
-      "name": "FMV Store",
-      "category": "家電量販店",
-      "evidenceQuote": "FMV Store エポスポイント 5 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "michael-kors-outlet",
-      "name": "マイケル・コース オンラインアウトレットストア",
-      "category": "ファッション",
-      "evidenceQuote": "マイケル・コース オンラインアウトレットストア エポスポイント 13 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "est-online-shop",
-      "name": "est（エスト）公式オンラインショップ",
-      "category": "美容",
-      "evidenceQuote": "est（エスト）公式オンラインショップ エポスポイント 10 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "dynabook-direct",
-      "name": "Dynabook Direct",
-      "category": "家電量販店",
-      "evidenceQuote": "Dynabook Direct エポスポイント 5 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "suntory-wellness-online",
-      "name": "サントリーウエルネスオンライン",
-      "category": "美容",
-      "evidenceQuote": "サントリーウエルネスオンライン エポスポイント 13 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "shop-japan",
-      "name": "ショップジャパン",
-      "category": "ネット通販",
-      "evidenceQuote": "ショップジャパン エポスポイント 17 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "e87-com",
-      "name": "e87.com（千趣会 イイハナ）",
-      "category": "雑貨",
-      "evidenceQuote": "e87.com（千趣会 イイハナ） エポスポイント 21 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "moma-design-store",
-      "name": "MoMA Design Store",
-      "category": "雑貨",
-      "evidenceQuote": "MoMA Design Store エポスポイント 9 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "honeys",
-      "name": "Honeys",
-      "category": "ファッション",
-      "evidenceQuote": "Honeys エポスポイント 13 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "apa-hotels",
-      "name": "アパホテルズ＆リゾーツ",
-      "category": "ホテル",
-      "evidenceQuote": "アパホテルズ＆リゾーツ エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "nippon-ryoko",
-      "name": "日本旅行",
-      "category": "旅行代理店",
-      "evidenceQuote": "日本旅行 エポスポイント 5 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "storeId": "his",
-      "name": "HIS",
-      "category": "旅行代理店",
-      "evidenceQuote": "HIS（エイチアイエス） エポスポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "storeId": "shein",
       "name": "SHEIN",
       "category": "ファッション",
       "evidenceQuote": "SHEIN エポスポイント 7 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "adidas-online-shop",
+      "name": "adidas ONLINE SHOP",
+      "category": "ファッション",
+      "evidenceQuote": "adidas ONLINE SHOP エポスポイント 7 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "agoda",
+      "name": "アゴダ",
+      "category": "ホテル",
+      "evidenceQuote": "国内・海外のホテル予約ならアゴダ エポスポイント 7 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "expedia",
+      "name": "エクスペディア",
+      "category": "旅行代理店",
+      "evidenceQuote": "【海外・国内ホテル】旅行予約のエクスペディア エポスポイント 10 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "tripcom-flights",
+      "name": "Trip.com（航空券）",
+      "category": "旅行代理店",
+      "evidenceQuote": "Trip.com（航空券） エポスポイント 2 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "rakuten-travel",
+      "name": "楽天トラベル",
+      "category": "旅行代理店",
+      "evidenceQuote": "楽天トラベル【楽天市場】 エポスポイント 2 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "tripcom-hotels",
+      "name": "Trip.com（ホテル）",
+      "category": "ホテル",
+      "evidenceQuote": "Trip.com（ホテル） エポスポイント 6 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "shiseido-online-store",
+      "name": "資生堂オンラインストア",
+      "category": "美容",
+      "evidenceQuote": "資生堂オンラインストア エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "orbis",
+      "name": "オルビス",
+      "category": "美容",
+      "evidenceQuote": "オルビス エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "at-cosme-shopping",
+      "name": "@cosme SHOPPING",
+      "category": "美容",
+      "evidenceQuote": "@cosme SHOPPING エポスポイント 4 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "dhc-online-shop",
+      "name": "DHCオンラインショップ",
+      "category": "美容",
+      "evidenceQuote": "DHCオンラインショップ エポスポイント 9 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "loccitane-online-shop",
+      "name": "ロクシタンオンラインショップ",
+      "category": "美容",
+      "evidenceQuote": "ロクシタンオンラインショップ エポスポイント 4 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "nitori",
+      "name": "ニトリ",
+      "category": "ネット通販",
+      "evidenceQuote": "ニトリ 家具・インテリアの通販サイト【楽天市場】 エポスポイント 2 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "daiso-netstore",
+      "name": "ダイソーネットストア",
+      "category": "ネット通販",
+      "evidenceQuote": "ダイソーネットストア エポスポイント 4 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "cainz",
+      "name": "カインズ",
+      "category": "ホームセンター",
+      "evidenceQuote": "カインズ エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "keyuca-online-shop",
+      "name": "KEYUCA オンラインショップ",
+      "category": "雑貨",
+      "evidenceQuote": "KEYUCA オンラインショップ エポスポイント 5 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "agoda-activities",
+      "name": "アゴダ（遊び・体験予約）",
+      "category": "旅行代理店",
+      "evidenceQuote": "国内・海外の遊び・体験予約ならアゴダ エポスポイント 6 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "agoda-flights",
+      "name": "アゴダ（格安航空券予約）",
+      "category": "旅行代理店",
+      "evidenceQuote": "国内・海外の格安航空券予約ならアゴダ エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "bcl-company-online",
+      "name": "BCLカンパニー公式オンラインサイト",
+      "category": "美容",
+      "evidenceQuote": "BCLカンパニー公式オンラインサイト エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "takami-official-online",
+      "name": "タカミ公式オンラインショップ",
+      "category": "美容",
+      "evidenceQuote": "タカミ公式オンラインショップ エポスポイント 9 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "new-balance-outlet",
+      "name": "ニューバランス公式オンラインアウトレット",
+      "category": "ファッション",
+      "evidenceQuote": "ニューバランス公式オンラインアウトレット エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "blue-bottle-coffee-online",
+      "name": "ブルーボトルコーヒー公式オンラインストア",
+      "category": "飲食",
+      "evidenceQuote": "ブルーボトルコーヒー公式オンラインストア エポスポイント 6 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "maison-margiela-fragrances",
+      "name": "メゾン マルジェラ フレグランス公式オンラインストア",
+      "category": "美容",
+      "evidenceQuote": "メゾン マルジェラ フレグランス公式オンラインストア エポスポイント 17 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "overe-online-shop",
+      "name": "overE 公式オンラインショップ",
+      "category": "ファッション",
+      "evidenceQuote": "overE 公式オンラインショップ エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "adobe-creative-cloud",
+      "name": "Adobe Creative Cloud",
+      "category": "ネットサービスのみ",
+      "evidenceQuote": "Adobe Creative Cloud エポスポイント 30 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "nissen-online",
+      "name": "ニッセンオンライン",
+      "category": "ネット通販",
+      "evidenceQuote": "ニッセンオンライン エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "yofuku-no-aoyama-online",
+      "name": "洋服の青山オンラインストア",
+      "category": "ファッション",
+      "evidenceQuote": "洋服の青山オンラインストア エポスポイント 25 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "oisix",
+      "name": "Oisix（おいしっくす）",
+      "category": "ネット通販",
+      "evidenceQuote": "Oisix（おいしっくす） エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "gap-online-store",
+      "name": "Gapオンラインストア",
+      "category": "ファッション",
+      "evidenceQuote": "Gapオンラインストア エポスポイント 10 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "dr-ci-labo",
+      "name": "ドクターシーラボ公式オンラインショップ",
+      "category": "美容",
+      "evidenceQuote": "ドクターシーラボ公式オンラインショップ エポスポイント 30 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "charles-keith",
+      "name": "CHARLES & KEITH 公式オンラインストア",
+      "category": "ファッション",
+      "evidenceQuote": "CHARLES & KEITH 公式オンラインストア エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "belluna-gourmet",
+      "name": "ベルーナグルメ",
+      "category": "ネット通販",
+      "evidenceQuote": "ベルーナグルメ エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "nars-online-shop",
+      "name": "NARS公式オンラインショップ",
+      "category": "美容",
+      "evidenceQuote": "NARS公式オンラインショップ エポスポイント 14 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "hotels-com",
+      "name": "ホテルズドットコム",
+      "category": "ホテル",
+      "evidenceQuote": "ホテルズドットコム エポスポイント 9 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "ipsa-official-site",
+      "name": "IPSA 公式サイト",
+      "category": "美容",
+      "evidenceQuote": "IPSA 公式サイト エポスポイント 19 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "la-roche-posay",
+      "name": "ラ ロッシュ ポゼ公式ブランド・通販サイト",
+      "category": "美容",
+      "evidenceQuote": "ラ ロッシュ ポゼ公式ブランド・通販サイト エポスポイント 14 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "jal-pack-domestic",
+      "name": "ジャルパック 国内ツアー",
+      "category": "旅行代理店",
+      "evidenceQuote": "ジャルパック 国内ツアー エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "jal-pack-international",
+      "name": "ジャルパック 海外ツアー",
+      "category": "旅行代理店",
+      "evidenceQuote": "ジャルパック 海外ツアー エポスポイント 4 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "aeon-shop",
+      "name": "おうちでイオン イオンショップ",
+      "category": "スーパー",
+      "evidenceQuote": "おうちでイオン イオンショップ エポスポイント 7 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "expedia-flights-hotels",
+      "name": "エクスペディア（航空券＋宿泊）",
+      "category": "旅行代理店",
+      "evidenceQuote": "【航空券＋宿泊の同時予約】旅行予約のエクスペディア エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "view-travel",
+      "name": "びゅうトラベル",
+      "category": "旅行代理店",
+      "evidenceQuote": "びゅうトラベル（えきねっと JR東日本国内ツアー） エポスポイント 5 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "cefinn-online-shop",
+      "name": "セフィーヌ 公式オンラインショップ",
+      "category": "美容",
+      "evidenceQuote": "セフィーヌ 公式オンラインショップ エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "jtb-tabimonogatari",
+      "name": "JTB旅物語公式サイト",
+      "category": "旅行代理店",
+      "evidenceQuote": "JTB旅物語公式サイト エポスポイント 5 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "big-holiday-ski",
+      "name": "ビッグホリデースキーツアー＆スノボツアー予約サイト",
+      "category": "旅行代理店",
+      "evidenceQuote": "ビッグホリデースキーツアー＆スノボツアー予約サイト エポスポイント 5 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "ana-travelers",
+      "name": "ANAトラベラーズ",
+      "category": "旅行代理店",
+      "evidenceQuote": "ANAの国内・海外ツアー【ANAトラベラーズ】 エポスポイント 4 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "belluna-catalog",
+      "name": "カタログ通販ベルーナ（Belluna）",
+      "category": "ネット通販",
+      "evidenceQuote": "カタログ通販ベルーナ（Belluna） エポスポイント 10 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "fmv-store",
+      "name": "FMV Store",
+      "category": "家電量販店",
+      "evidenceQuote": "FMV Store エポスポイント 5 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "michael-kors-outlet",
+      "name": "マイケル・コース オンラインアウトレットストア",
+      "category": "ファッション",
+      "evidenceQuote": "マイケル・コース オンラインアウトレットストア エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "est-online-shop",
+      "name": "est（エスト）公式オンラインショップ",
+      "category": "美容",
+      "evidenceQuote": "est（エスト）公式オンラインショップ エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "dynabook-direct",
+      "name": "Dynabook Direct",
+      "category": "家電量販店",
+      "evidenceQuote": "Dynabook Direct エポスポイント 5 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "suntory-wellness",
+      "name": "サントリーウエルネスオンライン",
+      "category": "美容",
+      "evidenceQuote": "サントリーウエルネスオンライン エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "shop-japan",
+      "name": "ショップジャパン",
+      "category": "ネット通販",
+      "evidenceQuote": "ショップジャパン エポスポイント 18 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "e87-com",
+      "name": "e87.com（千趣会 イイハナ）",
+      "category": "ネット通販",
+      "evidenceQuote": "e87.com（千趣会 イイハナ） エポスポイント 22 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "moma-design-store",
+      "name": "MoMA Design Store",
+      "category": "雑貨",
+      "evidenceQuote": "MoMA Design Store エポスポイント 9 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "honeys",
+      "name": "Honeys",
+      "category": "ファッション",
+      "evidenceQuote": "Honeys エポスポイント 13 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "apahotels",
+      "name": "アパホテルズ＆リゾーツ",
+      "category": "ホテル",
+      "evidenceQuote": "アパホテルズ＆リゾーツ エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "nihon-ryoko",
+      "name": "日本旅行",
+      "category": "旅行代理店",
+      "evidenceQuote": "日本旅行 エポスポイント 5 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "storeId": "his",
+      "name": "HIS（エイチアイエス）",
+      "category": "旅行代理店",
+      "evidenceQuote": "HIS（エイチアイエス） エポスポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     }
   ]
 }
