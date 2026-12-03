@@ -1,9 +1,12 @@
 {
   "sourceId": "d-pay-campaigns",
   "sourceUrl": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/",
-  "fetchedAt": "2026-11-30T02:30:09.424Z",
-  "promptVersion": "campaign-vUnknown",
+  "fetchedAt": "2026-12-03T20:51:58.131Z",
+  "promptVersion": "campaign-v3.5",
   "extractor": "campaign",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "[fetch-failed:nonJson] Gemini could not extract structured data from this URL. Likely cause: page is a navigation hub, not the partner list itself. Raw response (first 300 chars):  I need to go through the content and find campaigns that fit the criteria. Many campaigns are \"抽選で\", \"最大○○ポイント\", \"山分け\", or \"サイト限定\" (online only), \"dポイントカード\" (point card only, not d-払い payment app), or financial/insurance products, which should be filtered out. Let's list potential candidates that"
+  "programs": [],
+  "memberships": [],
+  "stores": [],
+  "notes": "条件に合致する具体的なチェーン店ごとの明確な定率上乗せキャンペーンがリストから直接取得できなかったため空で出力"
 }
