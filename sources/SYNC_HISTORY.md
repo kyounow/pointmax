@@ -3,6 +3,25 @@
 > 自動生成。最新が上、最大 52 件。`scripts/sync/report.ts` が cron 実行ごとに先頭追記する。
 > アプリ内「更新履歴」タブから同じデータを参照可能。
 
+## 2026-12-07 (auto 0 件 / review 49 件)
+
+- source 数: 5
+
+### Review queue 内訳 (49 件)
+| 理由 | 件数 |
+|---|---:|
+| missingProgramBody | 37 |
+| idCollision | 8 |
+| lowConfidence | 2 |
+| tierMove | 1 |
+| storeAdditionsDisabled | 1 |
+
+<details><summary>追加項目 0 件</summary>
+
+</details>
+
+---
+
 ## 2026-12-04 (auto 0 件 / review 45 件)
 
 - source 数: 5
@@ -1253,25 +1272,6 @@
 
 ### Pontaポイント 提携店・サービス (公式) / 提携店舗 (1)
 - Pontaカード提示 0.5% → 羽田空港ペットホテル
-
-</details>
-
----
-
-## 2026-06-15 (auto 0 件 / review 33 件)
-
-- source 数: 14
-
-### Review queue 内訳 (33 件)
-| 理由 | 件数 |
-|---|---:|
-| storeAdditionsDisabled | 14 |
-| idCollision | 6 |
-| lowConfidence | 5 |
-| missingStoreBody | 4 |
-| userBlocked | 4 |
-
-<details><summary>追加項目 0 件</summary>
 
 </details>
 

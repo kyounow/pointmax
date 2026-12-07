@@ -1,12 +1,30 @@
 {
   "sourceId": "epos-tamaru-market",
   "sourceUrl": "https://tamaru.eposcard.co.jp/",
-  "fetchedAt": "2026-12-03T20:51:49.930Z",
+  "fetchedAt": "2026-12-07T02:14:39.942Z",
   "promptVersion": "epos-tamaru-v1.1",
   "extractor": "epos-tamaru",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "Qoo10を新規追加、既存ショップの倍率情報を更新",
+  "notes": "主要な新規チェーンおよび既存プログラムの確認",
   "programs": [
+    {
+      "programId": "prog-epos-tamaru-2x",
+      "name": "たまるマーケット (2倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "epos-card",
+        "epos-gold",
+        "epos-platinum"
+      ],
+      "rate": 0.01,
+      "currencyId": "epos",
+      "bonusType": "primary",
+      "conditions": "たまるマーケット経由での購入が必要。",
+      "entryUrl": "https://tamaru.eposcard.co.jp/",
+      "evidenceQuote": "ユニクロオンラインストア エポスポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
     {
       "programId": "prog-epos-tamaru-3x",
       "name": "たまるマーケット (3倍)",
@@ -24,23 +42,106 @@
       "evidenceQuote": "Qoo10 エポスポイント 3 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
-    }
-  ],
-  "memberships": [
+    },
     {
-      "programId": "prog-epos-tamaru-3x",
-      "storeId": "qoo10",
-      "evidenceQuote": "Qoo10 エポスポイント 3 倍",
+      "programId": "prog-epos-tamaru-4x",
+      "name": "たまるマーケット (4倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "epos-card",
+        "epos-gold",
+        "epos-platinum"
+      ],
+      "rate": 0.02,
+      "currencyId": "epos",
+      "bonusType": "primary",
+      "conditions": "たまるマーケット経由での購入が必要。",
+      "entryUrl": "https://tamaru.eposcard.co.jp/",
+      "evidenceQuote": "ビックカメラ.com エポスポイント 4 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-7x",
+      "name": "たまるマーケット (7倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "epos-card",
+        "epos-gold",
+        "epos-platinum"
+      ],
+      "rate": 0.035,
+      "currencyId": "epos",
+      "bonusType": "primary",
+      "conditions": "たまるマーケット経由での購入が必要。",
+      "entryUrl": "https://tamaru.eposcard.co.jp/",
+      "evidenceQuote": "SHEIN エポスポイント 7 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-10x",
+      "name": "たまるマーケット (10倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "epos-card",
+        "epos-gold",
+        "epos-platinum"
+      ],
+      "rate": 0.05,
+      "currencyId": "epos",
+      "bonusType": "primary",
+      "conditions": "たまるマーケット経由での購入が必要。",
+      "entryUrl": "https://tamaru.eposcard.co.jp/",
+      "evidenceQuote": "Gapオンラインストア エポスポイント 10 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-25x",
+      "name": "たまるマーケット (25倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "epos-card",
+        "epos-gold",
+        "epos-platinum"
+      ],
+      "rate": 0.125,
+      "currencyId": "epos",
+      "bonusType": "primary",
+      "conditions": "たまるマーケット経由での購入が必要。",
+      "entryUrl": "https://tamaru.eposcard.co.jp/",
+      "evidenceQuote": "洋服の青山オンラインストア エポスポイント 25 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }
   ],
-  "stores": [
+  "memberships": [
     {
-      "storeId": "qoo10",
-      "name": "Qoo10",
-      "category": "ネット通販",
-      "evidenceQuote": "Qoo10 エポスポイント 3 倍",
+      "programId": "prog-epos-tamaru-2x",
+      "storeId": "uniqlo",
+      "evidenceQuote": "ユニクロオンラインストア エポスポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-3x",
+      "storeId": "bic-camera",
+      "evidenceQuote": "コジマネット エポスポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-4x",
+      "storeId": "bic-camera",
+      "evidenceQuote": "ビックカメラ.com エポスポイント 4 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-epos-tamaru-25x",
+      "storeId": "aoki",
+      "evidenceQuote": "洋服の青山オンラインストア エポスポイント 25 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }

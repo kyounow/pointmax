@@ -1,90 +1,52 @@
 {
   "sourceId": "jcb-jpoint-partners",
   "sourceUrl": "https://j-pointpartner.jcb.co.jp/search",
-  "fetchedAt": "2026-12-03T20:51:42.058Z",
+  "fetchedAt": "2026-12-07T02:14:31.440Z",
   "promptVersion": "jcb-jpoint-v1.3",
   "extractor": "jcb-jpoint",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "J-POINTパートナー検索結果を抽出、主要チェーン店のみ登録",
+  "notes": "新規チェーン店としてタカシマヤグループおよび洋服の青山等を抽出",
   "programs": [
     {
-      "programId": "prog-jcb-jpoint-2x",
-      "name": "J-POINT パートナー (2倍)",
+      "programId": "prog-jcb-jpoint-5x",
+      "name": "J-POINT パートナー (5倍)",
       "scope": "member-stores",
       "cardIds": [
         "jcb-w"
       ],
-      "rate": 0.015,
+      "rate": 0.03,
       "currencyId": "j-point",
       "bonusType": "primary",
       "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
       "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
-      "evidenceQuote": "メルカリ ポイント 2 倍",
+      "evidenceQuote": "洋服の青山 ポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-jcb-jpoint-3x",
-      "name": "J-POINT パートナー (3倍)",
+      "programId": "prog-jcb-jpoint-gold-5x",
+      "name": "J-POINT パートナー Gold (5倍)",
       "scope": "member-stores",
       "cardIds": [
-        "jcb-w"
+        "jcb-gold"
       ],
-      "rate": 0.02,
+      "rate": 0.025,
       "currencyId": "j-point",
       "bonusType": "primary",
       "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
       "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
-      "evidenceQuote": "Amazon.co.jp ポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-jcb-jpoint-20x",
-      "name": "J-POINT パートナー (20倍)",
-      "scope": "member-stores",
-      "cardIds": [
-        "jcb-w"
-      ],
-      "rate": 0.105,
-      "currencyId": "j-point",
-      "bonusType": "primary",
-      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
-      "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
-      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
+      "evidenceQuote": "洋服の青山 ポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }
   ],
-  "memberships": [
-    {
-      "programId": "prog-jcb-jpoint-2x",
-      "storeId": "mercari",
-      "evidenceQuote": "メルカリ ポイント 2 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-jcb-jpoint-3x",
-      "storeId": "amazon",
-      "evidenceQuote": "Amazon.co.jp ポイント 3 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-jcb-jpoint-20x",
-      "storeId": "domino-pizza",
-      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    }
-  ],
+  "memberships": [],
   "stores": [
     {
-      "storeId": "domino-pizza",
-      "name": "ドミノ・ピザ",
-      "category": "飲食",
-      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
+      "storeId": "yofuku-no-aoyama",
+      "name": "洋服の青山",
+      "category": "ファッション",
+      "evidenceQuote": "洋服の青山 ポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }

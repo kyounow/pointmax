@@ -1,12 +1,12 @@
 {
   "sourceId": "d-pay-campaigns",
   "sourceUrl": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/",
-  "fetchedAt": "2026-12-03T20:51:58.131Z",
+  "fetchedAt": "2026-12-07T02:14:47.143Z",
   "promptVersion": "campaign-v3.5",
   "extractor": "campaign",
   "geminiModel": "gemini-2.5-flash",
   "programs": [],
   "memberships": [],
   "stores": [],
-  "notes": "条件に合致する具体的なチェーン店ごとの明確な定率上乗せキャンペーンがリストから直接取得できなかったため空で出力"
+  "notes": "条件を満たす具体的な店舗型還元キャンペーンがページ内に確認できなかったため空で出力"
 }
