@@ -1,15 +1,15 @@
 {
   "sourceId": "smbc-vpoint-up",
   "sourceUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
-  "fetchedAt": "2026-11-26T03:21:43.943Z",
+  "fetchedAt": "2026-12-10T09:11:46.107Z",
   "promptVersion": "ongoing-program-v1.2",
   "extractor": "ongoing-program",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "Olive 常設優遇 (選べる特典) と対象コンビニ・飲食店スマホタッチ高還元を確認。ライフスタイル条件のプログラムは抽出対象外としました (円預金、外貨預金、住宅ローン、SBI証券、住友生命、カードローン、SMBC日興証券、Vトリップ、Oliveヘルスケア、マネーアシストプラス)。期間限定キャンペーンは抽出対象外としました。",
+  "notes": "対象コンビニ・飲食店でのスマホタッチ決済等による常時優遇プログラムを抽出（ライフスタイル条件付き特典は除外）。 [sync] schema 違反で除去したアイテム: memberships:1。",
   "programs": [
     {
       "programId": "prog-smbc-touch-conveni",
-      "name": "SMBC タッチ決済コンビニ・飲食店 高還元",
+      "name": "SMBC タッチ決済コンビニ・飲食店高還元",
       "scope": "member-stores",
       "cardIds": [
         "smbc-v",
@@ -18,59 +18,16 @@
       "paymentAppId": "pa-visa-touch",
       "rate": 0.075,
       "currencyId": "v-pt",
-      "bonusType": "addOn",
-      "description": "Visa/Mastercard タッチ決済で対象コンビニ・飲食店 最大+7.5%",
-      "conditions": "Visa/Mastercardのタッチ決済利用時のみ。一部対象外店舗、および一定金額以上のご利用は対象外となる場合があります。",
-      "officialUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
-      "evidenceQuote": "対象のコンビニ・飲食店でのスマホのVisaのタッチ決済・Mastercard®タッチ決済またはモバイルオーダーを利用＋7.5％還元",
-      "explicitness": 0.9,
-      "ambiguity": 0.1
-    },
-    {
-      "programId": "prog-smbc-olive-eraberu",
-      "name": "Oliveアカウント 選べる特典 Vポイントアッププログラム+1%",
-      "scope": "all-stores",
-      "cardIds": [
-        "olive"
-      ],
-      "rate": 0.01,
-      "currencyId": "v-pt",
-      "bonusType": "addOn",
-      "description": "Oliveアカウントの選べる特典で「Vポイントアッププログラム＋1％」を選択すると還元率が+1%アップ",
-      "conditions": "Oliveアカウントの選べる特典で「Vポイントアッププログラム＋1％」を選択した場合。Olive プラチナプリファードは2つ選択で+2%還元。",
-      "officialUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
-      "evidenceQuote": "Oliveアカウントの選べる特典 ＋1％ Oliveアカウントの選べる特典※で「Vポイントアッププログラム＋1％」をご選択",
-      "explicitness": 0.9,
-      "ambiguity": 0.1
-    },
-    {
-      "programId": "prog-smbc-seven-eleven-app",
-      "name": "セブン-イレブン スマホタッチ 最大11%還元 (アプリ提示含む)",
-      "scope": "member-stores",
-      "cardIds": [
-        "smbc-v",
-        "olive"
-      ],
-      "paymentAppId": "pa-visa-touch",
-      "rate": 0.11,
-      "currencyId": "v-pt",
       "bonusType": "primary",
-      "description": "セブン-イレブンでスマホのVisa/Mastercardタッチ決済とセブン-イレブンアプリ提示で最大11%還元",
-      "conditions": "セブン-イレブンでスマホのVisaのタッチ決済・Mastercardタッチ決済利用時、およびセブン-イレブンアプリの会員コード提示が必要。",
+      "description": "対象店舗でスマホのVisaのタッチ決済・Mastercardタッチ決済またはモバイルオーダー利用で最大+7.5%",
+      "conditions": "対象のコンビニ・飲食店にてスマホのタッチ決済またはモバイルオーダー利用時",
       "officialUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
-      "evidenceQuote": "条件達成でセブン-イレブン最大11%還元。 「最大11％」は、「対象のコンビニ・飲食店で最大8％還元」に加えて、3％が付与された合計還元率です。 「3％」のうち0.5％は、お支払い時のセブン-イレブンアプリの会員コード提示によって付与されたセブンマイルです。",
-      "explicitness": 0.9,
-      "ambiguity": 0.1
+      "evidenceQuote": "対象店舗でスマホのVisaのタッチ決済・Mastercard®タッチ決済またはモバイルオーダーを利用＋7.5％還元",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
     }
   ],
   "memberships": [
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "seicomart",
-      "evidenceQuote": "セイコーマート",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "conv-7eleven",
@@ -80,8 +37,15 @@
     },
     {
       "programId": "prog-smbc-touch-conveni",
-      "storeId": "poplar",
-      "evidenceQuote": "ポプラ",
+      "storeId": "conv-lawson",
+      "evidenceQuote": "ローソン",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-smbc-touch-conveni",
+      "storeId": "conv-familymart",
+      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、ファミリーマート等の記載",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -94,8 +58,15 @@
     },
     {
       "programId": "prog-smbc-touch-conveni",
-      "storeId": "conv-lawson",
-      "evidenceQuote": "ローソン",
+      "storeId": "seicomart",
+      "evidenceQuote": "セイコーマート",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-smbc-touch-conveni",
+      "storeId": "poplar",
+      "evidenceQuote": "ポプラ",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -185,13 +156,6 @@
     },
     {
       "programId": "prog-smbc-touch-conveni",
-      "storeId": "cocos",
-      "evidenceQuote": "ココス",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
       "storeId": "starbucks",
       "evidenceQuote": "スターバックス",
       "explicitness": 0.95,
@@ -217,122 +181,6 @@
       "evidenceQuote": "かっぱ寿司",
       "explicitness": 0.95,
       "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "steak-gusto",
-      "evidenceQuote": "ステーキガスト",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "karaage-karayoshi",
-      "evidenceQuote": "から好し",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "musashino-mori-coffee",
-      "evidenceQuote": "むさしの森珈琲",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "aiya",
-      "evidenceQuote": "藍屋",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "grazie-gardens",
-      "evidenceQuote": "グラッチェガーデンズ",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "uoya-michi",
-      "evidenceQuote": "魚屋路",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "chawan",
-      "evidenceQuote": "chawan",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "la-ohana",
-      "evidenceQuote": "La Ohana",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "tonkara-tei",
-      "evidenceQuote": "とんから亭",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "yumean-shokudo",
-      "evidenceQuote": "ゆめあん食堂",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "monana",
-      "evidenceQuote": "桃菜",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "hachiro-soba",
-      "evidenceQuote": "八郎そば",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "sanmarusan",
-      "evidenceQuote": "三〇三",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-seven-eleven-app",
-      "storeId": "conv-7eleven",
-      "evidenceQuote": "セブン-イレブン（※1）で、スマホのVisaのタッチ決済・Mastercardタッチ決済（※2）で支払うと、最大11％（※3）ポイント還元！",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    }
-  ],
-  "stores": [
-    {
-      "storeId": "freshness-burger",
-      "name": "フレッシュネスバーガー",
-      "category": "飲食",
-      "evidenceQuote": "フレッシュネスバーガー",
-      "explicitness": 0.9,
-      "ambiguity": 0.1
-    },
-    {
-      "storeId": "gyoza-no-ohsho",
-      "name": "餃子の王将",
-      "category": "飲食",
-      "evidenceQuote": "餃子の王将",
-      "explicitness": 0.9,
-      "ambiguity": 0.1
     }
   ]
 }

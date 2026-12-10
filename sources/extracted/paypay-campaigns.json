@@ -1,12 +1,12 @@
 {
   "sourceId": "paypay-campaigns",
   "sourceUrl": "https://paypay.ne.jp/event/",
-  "fetchedAt": "2026-11-26T03:22:35.694Z",
+  "fetchedAt": "2026-12-10T09:11:53.475Z",
   "promptVersion": "campaign-v3.5",
   "extractor": "campaign",
   "geminiModel": "gemini-2.5-flash",
   "programs": [],
   "memberships": [],
   "stores": [],
-  "notes": "抽出スコープとルールに基づき、具体的な還元率と期間が明確に提示された店舗固有のキャンペーンがありませんでした。PayPayスクラッチくじ、最大還元率（実効率不明）、抽選、商品限定（店舗情報なし）のキャンペーンは除外しました。"
+  "notes": "特定店舗および固定還元率の条件を満たす個別の加盟店キャンペーンが直接確認できないため空で出力"
 }

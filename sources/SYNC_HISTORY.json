@@ -2,6 +2,24 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T09:11:54.019Z",
+      "totalCount": 0,
+      "avgConfidence": null,
+      "sourcesProcessed": 5,
+      "bySource": [],
+      "items": [],
+      "reviewStats": {
+        "total": 31,
+        "byReason": {
+          "idCollision": 6,
+          "tierMove": 1,
+          "missingProgramBody": 23,
+          "storeAdditionsDisabled": 1
+        }
+      }
+    },
+    {
       "date": "2026-12-07",
       "generatedAt": "2026-12-07T02:14:47.564Z",
       "totalCount": 0,
@@ -1711,40 +1729,6 @@
           "userBlocked": 8,
           "excludedCategory": 20,
           "idCollision": 8
-        }
-      }
-    },
-    {
-      "date": "2026-06-18",
-      "generatedAt": "2026-06-17T22:55:47.376Z",
-      "totalCount": 1,
-      "avgConfidence": 0.902,
-      "sourcesProcessed": 14,
-      "bySource": [
-        {
-          "sourceId": "ponta-partners",
-          "collection": "memberships",
-          "count": 1,
-          "sourceLabel": "Pontaポイント 提携店・サービス (公式)",
-          "collectionLabel": "提携店舗"
-        }
-      ],
-      "items": [
-        {
-          "sourceId": "ponta-partners",
-          "collection": "memberships",
-          "summary": "Pontaカード提示 0.5% → 羽田空港ペットホテル",
-          "sourceLabel": "Pontaポイント 提携店・サービス (公式)",
-          "collectionLabel": "提携店舗"
-        }
-      ],
-      "reviewStats": {
-        "total": 143,
-        "byReason": {
-          "idCollision": 46,
-          "lowConfidence": 76,
-          "userBlocked": 8,
-          "excludedCategory": 13
         }
       }
     }
