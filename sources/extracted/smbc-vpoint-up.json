@@ -1,15 +1,15 @@
 {
   "sourceId": "smbc-vpoint-up",
   "sourceUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
-  "fetchedAt": "2026-12-10T09:11:46.107Z",
+  "fetchedAt": "2026-12-17T01:42:20.031Z",
   "promptVersion": "ongoing-program-v1.2",
   "extractor": "ongoing-program",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "対象コンビニ・飲食店でのスマホタッチ決済等による常時優遇プログラムを抽出（ライフスタイル条件付き特典は除外）。 [sync] schema 違反で除去したアイテム: memberships:1。",
+  "notes": "対象コンビニ・飲食店でのスマホタッチ決済による常設優遇プログラム（+7.5%）を抽出。ライフスタイル条件項目は除外。",
   "programs": [
     {
       "programId": "prog-smbc-touch-conveni",
-      "name": "SMBC タッチ決済コンビニ・飲食店高還元",
+      "name": "SMBCグループ対象店舗スマホタッチ決済高還元",
       "scope": "member-stores",
       "cardIds": [
         "smbc-v",
@@ -19,8 +19,8 @@
       "rate": 0.075,
       "currencyId": "v-pt",
       "bonusType": "primary",
-      "description": "対象店舗でスマホのVisaのタッチ決済・Mastercardタッチ決済またはモバイルオーダー利用で最大+7.5%",
-      "conditions": "対象のコンビニ・飲食店にてスマホのタッチ決済またはモバイルオーダー利用時",
+      "description": "対象のコンビニ・飲食店にてVisa/Mastercardのスマホタッチ決済またはモバイルオーダー利用で最大+7.5%",
+      "conditions": "対象店舗にてVisa/Mastercardのスマホタッチ決済またはモバイルオーダーを利用すること",
       "officialUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
       "evidenceQuote": "対象店舗でスマホのVisaのタッチ決済・Mastercard®タッチ決済またはモバイルオーダーを利用＋7.5％還元",
       "explicitness": 0.95,
@@ -30,157 +30,157 @@
   "memberships": [
     {
       "programId": "prog-smbc-touch-conveni",
-      "storeId": "conv-7eleven",
-      "evidenceQuote": "セブン‐イレブン",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "conv-lawson",
-      "evidenceQuote": "ローソン",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "conv-familymart",
-      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、ファミリーマート等の記載",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
-      "storeId": "conv-ministop",
-      "evidenceQuote": "ミニストップ",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-smbc-touch-conveni",
       "storeId": "seicomart",
-      "evidenceQuote": "セイコーマート",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、マクドナルドなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "programId": "prog-smbc-touch-conveni",
+      "storeId": "conv-7eleven",
+      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、マクドナルドなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "poplar",
-      "evidenceQuote": "ポプラ",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、マクドナルドなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "programId": "prog-smbc-touch-conveni",
+      "storeId": "conv-ministop",
+      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、マクドナルドなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "programId": "prog-smbc-touch-conveni",
+      "storeId": "conv-lawson",
+      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、マクドナルドなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "mcdonalds",
-      "evidenceQuote": "マクドナルド",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "セイコーマート、セブン‐イレブン、ポプラ、ミニストップ、ローソン、マクドナルドなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "mos-burger",
-      "evidenceQuote": "モスバーガー",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "モスバーガー、ケンタッキーフライドチキン、吉野家など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "kfc",
-      "evidenceQuote": "ケンタッキーフライドチキン",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "モスバーガー、ケンタッキーフライドチキン、吉野家など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "yoshinoya",
-      "evidenceQuote": "吉野家",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "モスバーガー、ケンタッキーフライドチキン、吉野家など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "saizeriya",
-      "evidenceQuote": "サイゼリヤ",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "サイゼリヤ、ガスト、バーミヤン、しゃぶ葉、ジョナサン、夢庵など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "gusto",
-      "evidenceQuote": "ガスト",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "サイゼリヤ、ガスト、バーミヤン、しゃぶ葉、ジョナサン、夢庵など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "bamiyan",
-      "evidenceQuote": "バーミヤン",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "サイゼリヤ、ガスト、バーミヤン、しゃぶ葉、ジョナサン、夢庵など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "shabuyo",
-      "evidenceQuote": "しゃぶ葉",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "サイゼリヤ、ガスト、バーミヤン、しゃぶ葉、ジョナサン、夢庵など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "jonathan",
-      "evidenceQuote": "ジョナサン",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "サイゼリヤ、ガスト、バーミヤン、しゃぶ葉、ジョナサン、夢庵など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "yumetoan",
-      "evidenceQuote": "夢庵",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "サイゼリヤ、ガスト、バーミヤン、しゃぶ葉、ジョナサン、夢庵など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "sukiya",
-      "evidenceQuote": "すき家",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "すき家、はま寿司、ココスなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "hamazushi",
-      "evidenceQuote": "はま寿司",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "すき家、はま寿司、ココスなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
+    },
+    {
+      "programId": "prog-smbc-touch-conveni",
+      "storeId": "cocos",
+      "evidenceQuote": "すき家、はま寿司、ココスなど",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "starbucks",
-      "evidenceQuote": "スターバックス",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "スターバックス、ドトールコーヒーショップ、エクセルシオール カフェ、かっぱ寿司など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "doutor",
-      "evidenceQuote": "ドトールコーヒーショップ",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "スターバックス、ドトールコーヒーショップ、エクセルシオール カフェ、かっぱ寿司など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "excelsior-cafe",
-      "evidenceQuote": "エクセルシオール カフェ",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "スターバックス、ドトールコーヒーショップ、エクセルシオール カフェ、かっぱ寿司など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     },
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "kappa-sushi",
-      "evidenceQuote": "かっぱ寿司",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
+      "evidenceQuote": "スターバックス、ドトールコーヒーショップ、エクセルシオール カフェ、かっぱ寿司など",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     }
   ]
 }

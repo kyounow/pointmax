@@ -1,12 +1,12 @@
 {
   "sourceId": "paypay-campaigns",
   "sourceUrl": "https://paypay.ne.jp/event/",
-  "fetchedAt": "2026-12-10T09:11:53.475Z",
+  "fetchedAt": "2026-12-17T01:42:31.856Z",
   "promptVersion": "campaign-v3.5",
   "extractor": "campaign",
   "geminiModel": "gemini-2.5-flash",
   "programs": [],
   "memberships": [],
   "stores": [],
-  "notes": "特定店舗および固定還元率の条件を満たす個別の加盟店キャンペーンが直接確認できないため空で出力"
+  "notes": "ページ内のキャンペーンはSKU限定商品・きせかえ・抽選・スクラッチくじ・上限煽り等であり、チェーン店全体に適用される具体的な通常上乗せ率の根拠を満たすものが存在しないため抽出なし。"
 }
