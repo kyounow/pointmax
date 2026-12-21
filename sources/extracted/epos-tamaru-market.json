@@ -1,113 +1,12 @@
 {
   "sourceId": "epos-tamaru-market",
   "sourceUrl": "https://tamaru.eposcard.co.jp/",
-  "fetchedAt": "2026-12-14T09:19:59.749Z",
+  "fetchedAt": "2026-12-21T00:10:30.237Z",
   "promptVersion": "epos-tamaru-v1.1",
   "extractor": "epos-tamaru",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "主要な新規チェーンおよび既存プログラムの確認",
-  "programs": [
-    {
-      "programId": "prog-epos-tamaru-6x",
-      "name": "たまるマーケット (6倍)",
-      "scope": "member-stores",
-      "cardIds": [
-        "epos-card",
-        "epos-gold",
-        "epos-platinum"
-      ],
-      "rate": 0.03,
-      "currencyId": "epos",
-      "bonusType": "primary",
-      "conditions": "たまるマーケット経由での購入が必要。",
-      "entryUrl": "https://tamaru.eposcard.co.jp/",
-      "evidenceQuote": "AliExpress エポスポイント 6 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-epos-tamaru-7x",
-      "name": "たまるマーケット (7倍)",
-      "scope": "member-stores",
-      "cardIds": [
-        "epos-card",
-        "epos-gold",
-        "epos-platinum"
-      ],
-      "rate": 0.035,
-      "currencyId": "epos",
-      "bonusType": "primary",
-      "conditions": "たまるマーケット経由での購入が必要。",
-      "entryUrl": "https://tamaru.eposcard.co.jp/",
-      "evidenceQuote": "SHEIN エポスポイント 7 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-epos-tamaru-10x",
-      "name": "たまるマーケット (10倍)",
-      "scope": "member-stores",
-      "cardIds": [
-        "epos-card",
-        "epos-gold",
-        "epos-platinum"
-      ],
-      "rate": 0.05,
-      "currencyId": "epos",
-      "bonusType": "primary",
-      "conditions": "たまるマーケット経由での購入が必要。",
-      "entryUrl": "https://tamaru.eposcard.co.jp/",
-      "evidenceQuote": "【海外・国内ホテル】旅行予約のエクスペディア エポスポイント 10 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-epos-tamaru-25x",
-      "name": "たまるマーケット (25倍)",
-      "scope": "member-stores",
-      "cardIds": [
-        "epos-card",
-        "epos-gold",
-        "epos-platinum"
-      ],
-      "rate": 0.125,
-      "currencyId": "epos",
-      "bonusType": "primary",
-      "conditions": "たまるマーケット経由での購入が必要。",
-      "entryUrl": "https://tamaru.eposcard.co.jp/",
-      "evidenceQuote": "洋服の青山オンラインストア エポスポイント 25 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    }
-  ],
-  "memberships": [
-    {
-      "programId": "prog-epos-tamaru-6x",
-      "storeId": "aliexpress",
-      "evidenceQuote": "AliExpress エポスポイント 6 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-epos-tamaru-7x",
-      "storeId": "shein",
-      "evidenceQuote": "SHEIN エポスポイント 7 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-epos-tamaru-10x",
-      "storeId": "expedia",
-      "evidenceQuote": "【海外・国内ホテル】旅行予約のエクスペディア エポスポイント 10 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    },
-    {
-      "programId": "prog-epos-tamaru-25x",
-      "storeId": "yofukukan-aoyama",
-      "evidenceQuote": "洋服の青山オンラインストア エポスポイント 25 倍",
-      "explicitness": 0.95,
-      "ambiguity": 0.05
-    }
-  ]
+  "notes": "新規ショップ情報の確認を実施、該当なし。既存データ維持。",
+  "programs": [],
+  "memberships": [],
+  "stores": []
 }

@@ -1,11 +1,11 @@
 {
   "sourceId": "jcb-jpoint-partners",
   "sourceUrl": "https://j-pointpartner.jcb.co.jp/search",
-  "fetchedAt": "2026-12-14T09:19:42.390Z",
+  "fetchedAt": "2026-12-21T00:10:22.310Z",
   "promptVersion": "jcb-jpoint-v1.3",
   "extractor": "jcb-jpoint",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "J-POINTパートナー検索ページより主要チェーンの新規・更新情報を抽出",
+  "notes": "J-POINTパートナー一覧から主要店舗データを取得。",
   "programs": [
     {
       "programId": "prog-jcb-jpoint-5x",
@@ -19,23 +19,23 @@
       "bonusType": "primary",
       "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録が必要。",
       "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
-      "evidenceQuote": "AOKI ... 5 倍",
+      "evidenceQuote": "AOKI ポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-jcb-jpoint-gold-5x",
-      "name": "J-POINT パートナー Gold (5倍)",
+      "programId": "prog-jcb-jpoint-10x",
+      "name": "J-POINT パートナー (10倍)",
       "scope": "member-stores",
       "cardIds": [
-        "jcb-gold"
+        "jcb-w"
       ],
-      "rate": 0.025,
+      "rate": 0.055,
       "currencyId": "j-point",
       "bonusType": "primary",
       "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録が必要。",
       "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
-      "evidenceQuote": "AOKI ... 5 倍",
+      "evidenceQuote": "タクシーアプリ『GO』 ポイント 10 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }
@@ -44,16 +44,26 @@
     {
       "programId": "prog-jcb-jpoint-5x",
       "storeId": "aoki",
-      "evidenceQuote": "AOKI 5倍",
+      "evidenceQuote": "AOKI ポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-jcb-jpoint-gold-5x",
-      "storeId": "aoki",
-      "evidenceQuote": "AOKI 5倍",
+      "programId": "prog-jcb-jpoint-10x",
+      "storeId": "koji",
+      "evidenceQuote": "タクシーアプリ『GO』 ポイント 10 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
+    }
+  ],
+  "stores": [
+    {
+      "storeId": "owndays",
+      "name": "OWNDAYS",
+      "category": "メガネ",
+      "evidenceQuote": "OWNDAYS／オンデーズ ポイント 3 倍",
+      "explicitness": 0.9,
+      "ambiguity": 0.1
     }
   ]
 }

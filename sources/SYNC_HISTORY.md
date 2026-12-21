@@ -3,6 +3,24 @@
 > 自動生成。最新が上、最大 52 件。`scripts/sync/report.ts` が cron 実行ごとに先頭追記する。
 > アプリ内「更新履歴」タブから同じデータを参照可能。
 
+## 2026-12-21 (auto 0 件 / review 28 件)
+
+- source 数: 5
+
+### Review queue 内訳 (28 件)
+| 理由 | 件数 |
+|---|---:|
+| lowConfidence | 23 |
+| idCollision | 3 |
+| missingProgramBody | 1 |
+| missingStoreBody | 1 |
+
+<details><summary>追加項目 0 件</summary>
+
+</details>
+
+---
+
 ## 2026-12-17 (auto 0 件 / review 35 件)
 
 - source 数: 5
@@ -1224,24 +1242,6 @@
 - J-POINT パートナー (2倍) Gold向け → ソフマップ
 - J-POINT パートナー (2倍) Gold向け → 三井のカーシェアーズ
 - J-POINT パートナー (2倍) Gold向け → 好日山荘
-
-</details>
-
----
-
-## 2026-06-25 (auto 0 件 / review 41 件)
-
-- source 数: 14
-
-### Review queue 内訳 (41 件)
-| 理由 | 件数 |
-|---|---:|
-| lowConfidence | 20 |
-| excludedCategory | 11 |
-| userBlocked | 8 |
-| idCollision | 2 |
-
-<details><summary>追加項目 0 件</summary>
 
 </details>
 

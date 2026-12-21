@@ -2,6 +2,24 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T00:10:41.029Z",
+      "totalCount": 0,
+      "avgConfidence": null,
+      "sourcesProcessed": 5,
+      "bySource": [],
+      "items": [],
+      "reviewStats": {
+        "total": 28,
+        "byReason": {
+          "idCollision": 3,
+          "missingProgramBody": 1,
+          "missingStoreBody": 1,
+          "lowConfidence": 23
+        }
+      }
+    },
+    {
       "date": "2026-12-17",
       "generatedAt": "2026-12-17T01:42:32.304Z",
       "totalCount": 0,
@@ -1607,24 +1625,6 @@
           "missingStoreBody": 112,
           "missingProgramBody": 6,
           "storeAdditionsDisabled": 55
-        }
-      }
-    },
-    {
-      "date": "2026-06-25",
-      "generatedAt": "2026-06-25T14:14:10.549Z",
-      "totalCount": 0,
-      "avgConfidence": null,
-      "sourcesProcessed": 14,
-      "bySource": [],
-      "items": [],
-      "reviewStats": {
-        "total": 41,
-        "byReason": {
-          "userBlocked": 8,
-          "excludedCategory": 11,
-          "idCollision": 2,
-          "lowConfidence": 20
         }
       }
     }
