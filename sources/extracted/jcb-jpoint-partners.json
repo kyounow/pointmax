@@ -1,12 +1,44 @@
 {
   "sourceId": "jcb-jpoint-partners",
   "sourceUrl": "https://j-pointpartner.jcb.co.jp/search",
-  "fetchedAt": "2026-12-21T00:10:22.310Z",
+  "fetchedAt": "2026-12-28T00:33:46.603Z",
   "promptVersion": "jcb-jpoint-v1.3",
   "extractor": "jcb-jpoint",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "J-POINTパートナー一覧から主要店舗データを取得。",
+  "notes": "J-POINTパートナー検索ページより主要チェーン店の加盟状況を確認、新規チェーン追加と既存データ更新を実施。",
   "programs": [
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "name": "J-POINT パートナー (2倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "jcb-w"
+      ],
+      "rate": 0.015,
+      "currencyId": "j-point",
+      "bonusType": "primary",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
+      "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
+      "evidenceQuote": "センチュリー21等 ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-3x",
+      "name": "J-POINT パートナー (3倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "jcb-w"
+      ],
+      "rate": 0.02,
+      "currencyId": "j-point",
+      "bonusType": "primary",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
+      "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
+      "evidenceQuote": "Amazon.co.jp ポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
     {
       "programId": "prog-jcb-jpoint-5x",
       "name": "J-POINT パートナー (5倍)",
@@ -17,9 +49,9 @@
       "rate": 0.03,
       "currencyId": "j-point",
       "bonusType": "primary",
-      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録が必要。",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
       "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
-      "evidenceQuote": "AOKI ポイント 5 倍",
+      "evidenceQuote": "洋服の青山 ポイント 5 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },
@@ -33,14 +65,106 @@
       "rate": 0.055,
       "currencyId": "j-point",
       "bonusType": "primary",
-      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録が必要。",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
       "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
       "evidenceQuote": "タクシーアプリ『GO』 ポイント 10 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-20x",
+      "name": "J-POINT パートナー (20倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "jcb-w"
+      ],
+      "rate": 0.105,
+      "currencyId": "j-point",
+      "bonusType": "primary",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
+      "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
+      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-2x",
+      "name": "J-POINT パートナー Gold (2倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "jcb-gold"
+      ],
+      "rate": 0.01,
+      "currencyId": "j-point",
+      "bonusType": "primary",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
+      "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
+      "evidenceQuote": "ビックカメラ/ビックドラッグ ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-3x",
+      "name": "J-POINT パートナー Gold (3倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "jcb-gold"
+      ],
+      "rate": 0.015,
+      "currencyId": "j-point",
+      "bonusType": "primary",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
+      "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
+      "evidenceQuote": "Amazon.co.jp ポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-20x",
+      "name": "J-POINT パートナー Gold (20倍)",
+      "scope": "member-stores",
+      "cardIds": [
+        "jcb-gold"
+      ],
+      "rate": 0.1,
+      "currencyId": "j-point",
+      "bonusType": "primary",
+      "conditions": "J-POINT パートナーサイトで店ごとのポイントアップ登録 (無料、期限なし) が必要。",
+      "entryUrl": "https://j-pointpartner.jcb.co.jp/search",
+      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }
   ],
   "memberships": [
+    {
+      "programId": "prog-jcb-jpoint-3x",
+      "storeId": "amazon",
+      "evidenceQuote": "Amazon.co.jp ポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-3x",
+      "storeId": "amazon",
+      "evidenceQuote": "Amazon.co.jp ポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-20x",
+      "storeId": "domino-pizza",
+      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-20x",
+      "storeId": "domino-pizza",
+      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
     {
       "programId": "prog-jcb-jpoint-5x",
       "storeId": "aoki",
@@ -49,21 +173,211 @@
       "ambiguity": 0.05
     },
     {
-      "programId": "prog-jcb-jpoint-10x",
-      "storeId": "koji",
-      "evidenceQuote": "タクシーアプリ『GO』 ポイント 10 倍",
+      "programId": "prog-jcb-jpoint-3x",
+      "storeId": "keio-dept",
+      "evidenceQuote": "京王百貨店 ポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "joshin",
+      "evidenceQuote": "ジョーシン ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "kojima",
+      "evidenceQuote": "コジマ ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "sofmap",
+      "evidenceQuote": "ソフマップ ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "maruzen-junkudo-shoten",
+      "evidenceQuote": "丸善・ジュンク堂書店 ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-20x",
+      "storeId": "sukiya",
+      "evidenceQuote": "すき家 ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-20x",
+      "storeId": "gusto",
+      "evidenceQuote": "ガスト ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-20x",
+      "storeId": "bamiyan",
+      "evidenceQuote": "バーミヤン ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-20x",
+      "storeId": "jonathan",
+      "evidenceQuote": "ジョナサン ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-20x",
+      "storeId": "yoshinoya",
+      "evidenceQuote": "吉野家 ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-3x",
+      "storeId": "conv-7eleven",
+      "evidenceQuote": "セブン-イレブン ポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "bic-camera",
+      "evidenceQuote": "ビックカメラ/ビックドラッグ ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-2x",
+      "storeId": "bic-camera",
+      "evidenceQuote": "ビックカメラ/ビックドラッグ ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "welcia",
+      "evidenceQuote": "ウエルシア・ハックドラッグ・金光薬品 ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-2x",
+      "storeId": "welcia",
+      "evidenceQuote": "ウエルシア・ハックドラッグ・金光薬品 ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "mercari",
+      "evidenceQuote": "メルカリ ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-2x",
+      "storeId": "mercari",
+      "evidenceQuote": "メルカリ ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-2x",
+      "storeId": "apollo-station",
+      "evidenceQuote": "apollostation ポイント 2 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-jcb-jpoint-gold-2x",
+      "storeId": "apollo-station",
+      "evidenceQuote": "apollostation ポイント 2 倍",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }
   ],
   "stores": [
     {
-      "storeId": "owndays",
-      "name": "OWNDAYS",
-      "category": "メガネ",
-      "evidenceQuote": "OWNDAYS／オンデーズ ポイント 3 倍",
-      "explicitness": 0.9,
-      "ambiguity": 0.1
+      "storeId": "domino-pizza",
+      "name": "ドミノ・ピザ",
+      "category": "飲食",
+      "evidenceQuote": "ドミノ・ピザ ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "app-store",
+      "name": "App Store",
+      "category": "ネット通販",
+      "evidenceQuote": "App Store ポイント 最大 5 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "u-next",
+      "name": "U-NEXT",
+      "category": "音楽・映像",
+      "evidenceQuote": "U-NEXT ポイント 最大 5 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "hulu",
+      "name": "Hulu",
+      "category": "音楽・映像",
+      "evidenceQuote": "Hulu ポイント 最大 5 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "disney-plus",
+      "name": "ディズニープラス",
+      "category": "音楽・映像",
+      "evidenceQuote": "ディズニープラス ポイント 20 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "uber-eats",
+      "name": "Uber Eats",
+      "category": "ネット通販",
+      "evidenceQuote": "Uber Eats ポイント 3 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "google-play",
+      "name": "Google Play",
+      "category": "ネット通販",
+      "evidenceQuote": "Google Play ポイント 最大 5 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "comic-seamo",
+      "name": "コミックシーモア",
+      "category": "書店",
+      "evidenceQuote": "コミックシーモア ポイント 最大 5 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "storeId": "orihica",
+      "name": "洋服の青山",
+      "category": "ファッション",
+      "evidenceQuote": "洋服の青山 ポイント 5 倍",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
     }
   ]
 }

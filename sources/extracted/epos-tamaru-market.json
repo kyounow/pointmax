@@ -1,12 +1,11 @@
 {
   "sourceId": "epos-tamaru-market",
   "sourceUrl": "https://tamaru.eposcard.co.jp/",
-  "fetchedAt": "2026-12-21T00:10:30.237Z",
+  "fetchedAt": "2026-12-28T00:33:57.180Z",
   "promptVersion": "epos-tamaru-v1.1",
   "extractor": "epos-tamaru",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "新規ショップ情報の確認を実施、該当なし。既存データ維持。",
+  "notes": "主要な常設ショップ情報の確認完了。新規追加対象チェーンなし。",
   "programs": [],
-  "memberships": [],
-  "stores": []
+  "memberships": []
 }

@@ -1,12 +1,12 @@
 {
   "sourceId": "d-pay-campaigns",
   "sourceUrl": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/",
-  "fetchedAt": "2026-12-21T00:10:40.476Z",
+  "fetchedAt": "2026-12-28T00:34:04.651Z",
   "promptVersion": "campaign-v3.5",
   "extractor": "campaign",
   "geminiModel": "gemini-2.5-flash",
   "programs": [],
   "memberships": [],
   "stores": [],
-  "notes": "有効な個別チェーン向け確定還元率キャンペーンなし"
+  "notes": "有効な具体的な還元率と期間が明確に揃った店舗依存のキャンペーンが見つからなかったため空で出力"
 }
