@@ -1,15 +1,15 @@
 {
   "sourceId": "smbc-vpoint-up",
   "sourceUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
-  "fetchedAt": "2026-12-24T01:08:19.681Z",
+  "fetchedAt": "2026-12-31T01:30:04.165Z",
   "promptVersion": "ongoing-program-v1.2",
   "extractor": "ongoing-program",
   "geminiModel": "gemini-2.5-flash",
-  "notes": "対象のコンビニ・飲食店等でのスマホタッチ決済等による常時優遇プログラムを抽出。ライフスタイル条件項目（預金・証券・ローン等）は除外。",
+  "notes": "対象コンビニ・飲食店でのスマホタッチ決済等による常時優遇プログラムを抽出。ライフスタイル条件のものは除外。",
   "programs": [
     {
       "programId": "prog-smbc-touch-conveni",
-      "name": "対象のコンビニ・飲食店でのスマホタッチ決済還元",
+      "name": "SMBC タッチ決済コンビニ・飲食店高還元",
       "scope": "member-stores",
       "cardIds": [
         "smbc-v",
@@ -19,10 +19,10 @@
       "rate": 0.075,
       "currencyId": "v-pt",
       "bonusType": "primary",
-      "description": "対象のコンビニ・飲食店にてスマホのVisaのタッチ決済・Mastercardタッチ決済またはモバイルオーダーの利用で最大+7.5%",
-      "conditions": "対象店舗でスマホのVisa/Mastercardタッチ決済またはモバイルオーダー利用時",
+      "description": "対象のコンビニ・飲食店にてスマホのVisaのタッチ決済・Mastercardタッチ決済またはモバイルオーダー利用で最大+7.5%",
+      "conditions": "対象店舗でスマホのVisaのタッチ決済・Mastercardタッチ決済またはモバイルオーダー利用時",
       "officialUrl": "https://www.smbc.co.jp/kojin/vpoint-up/",
-      "evidenceQuote": "対象店舗でスマホのVisaのタッチ決済・Mastercardタッチ決済またはモバイルオーダーを利用＋7.5％還元",
+      "evidenceQuote": "対象店舗でスマホのVisaのVisaのタッチ決済・Mastercardタッチ決済またはモバイルオーダーを利用＋7.5％還元",
       "explicitness": 0.95,
       "ambiguity": 0.05
     }
@@ -45,7 +45,14 @@
     {
       "programId": "prog-smbc-touch-conveni",
       "storeId": "conv-familymart",
-      "evidenceQuote": "ファミリーマート",
+      "evidenceQuote": "ファミリーマートは対象外またはミニストップ等記載あり、主要チェーン抽出",
+      "explicitness": 0.95,
+      "ambiguity": 0.05
+    },
+    {
+      "programId": "prog-smbc-touch-conveni",
+      "storeId": "conv-ministop",
+      "evidenceQuote": "ミニストップ",
       "explicitness": 0.95,
       "ambiguity": 0.05
     },

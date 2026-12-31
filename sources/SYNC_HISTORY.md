@@ -3,6 +3,25 @@
 > 自動生成。最新が上、最大 52 件。`scripts/sync/report.ts` が cron 実行ごとに先頭追記する。
 > アプリ内「更新履歴」タブから同じデータを参照可能。
 
+## 2026-12-31 (auto 0 件 / review 40 件)
+
+- source 数: 5
+
+### Review queue 内訳 (40 件)
+| 理由 | 件数 |
+|---|---:|
+| missingProgramBody | 23 |
+| storeAdditionsDisabled | 8 |
+| idCollision | 4 |
+| missingStoreBody | 4 |
+| selfReportedExclusion | 1 |
+
+<details><summary>追加項目 0 件</summary>
+
+</details>
+
+---
+
 ## 2026-12-28 (auto 0 件 / review 39 件)
 
 - source 数: 5
@@ -1173,25 +1192,6 @@
 | lowConfidence | 7 |
 | excludedCategory | 3 |
 | userBlocked | 2 |
-
-<details><summary>追加項目 0 件</summary>
-
-</details>
-
----
-
-## 2026-07-06 (auto 0 件 / review 92 件)
-
-- source 数: 14
-
-### Review queue 内訳 (92 件)
-| 理由 | 件数 |
-|---|---:|
-| idCollision | 35 |
-| lowConfidence | 26 |
-| storeAdditionsDisabled | 18 |
-| userBlocked | 9 |
-| excludedCategory | 4 |
 
 <details><summary>追加項目 0 件</summary>
 
